@@ -1,0 +1,60 @@
+
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Creative Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <h1 class="logo">Ankit R</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Hello, I'm <span>Ankit</span></h2>
+  <p id="typing"></p>
+  <button onclick="scrollToSection('contact')">Hire Me</button>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>I am a creative web developer passionate about building modern UI experiences.</p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills-container">
+    <div class="skill">HTML</div>
+    <div class="skill">CSS</div>
+    <div class="skill">JavaScript</div>
+  </div>
+</section>
+
+
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <form id="contactForm">
+    <input type="text" placeholder="Name" required /> <br/>
+    <input type="email" placeholder="Email" required /> <br/>
+    <input type="description" placeholder="Description" required /> <br/>
+    <button type="submit">Send</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Ankit R</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
